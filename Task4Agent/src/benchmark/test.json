@@ -1,0 +1,14 @@
+[
+  {
+    "question": "A farm has 15 chickens. The number of ducks is twice the number of chickens. 12 ducks are sold. How many ducks are left?",
+    "answer": 18
+  },
+  {
+    "question": "A pack of exercise books contains 10 books. Buy 4 packs, distribute 1 book to each of 25 students. How many books are left?",
+    "answer": 15
+  },
+  {
+    "question": "One lap of running track is 400 meters. Run 5 laps, then walk 200 meters. What is the total distance of exercise?",
+    "answer": 2200
+  }
+]

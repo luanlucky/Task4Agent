@@ -1,0 +1,14 @@
+[
+  {
+    "question": "A shop has 12 boxes of apples, 8 apples per box. 35 apples are sold. How many apples are left?",
+    "answer": 61
+  },
+  {
+    "question": "Tom saves 5 dollars per day for 9 days. He spends 22 dollars on stationery. How much money remains?",
+    "answer": 23
+  },
+  {
+    "question": "A truck carries 6 bags of rice per trip for 7 trips. Another 18 bags are delivered later. What is the total number of rice bags?",
+    "answer": 60
+  }
+]
